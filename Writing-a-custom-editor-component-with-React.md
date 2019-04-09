@@ -6,12 +6,13 @@ Inside this component, you have access to props.value & props.setValue. NB props
 
 ## Create custom editor component
 
-*CustomDropdownEditor.tsx*
-```typescript
-import React from 'react';
-import { PropertyEditorProps } from '@refract-cms/core';
-import { Typography, Theme } from '@material-ui/core';
-import { makeStyles } from '@material-ui/styles';
+_CustomDropdownEditor.tsx_
+
+```tsx
+import React from "react";
+import { PropertyEditorProps } from "@refract-cms/core";
+import { Typography, Theme } from "@material-ui/core";
+import { makeStyles } from "@material-ui/styles";
 
 const useStyles = makeStyles((theme: Theme) => ({
   highlightedText: {
@@ -25,9 +26,13 @@ export default ({ value, setValue }: PropertyEditorProps<number>) => {
   return (
     <div>
       <Typography className={classes.highlightedText} gutterBottom>
-        This is an example of using current theme to render text with primary color.
+        This is an example of using current theme to render text with primary
+        color.
       </Typography>
-      <select value={value} onChange={e => setValue(parseInt(e.target.value, 10))}>
+      <select
+        value={value}
+        onChange={e => setValue(parseInt(e.target.value, 10))}
+      >
         <option>1</option>
         <option>2</option>
         <option>3</option>
@@ -40,19 +45,14 @@ export default ({ value, setValue }: PropertyEditorProps<number>) => {
 ## Usage
 
 ```typescript
-import {
-  defineEntity,
-  RefractTypes,
-  Entity
-} from '@refract-cms/core';
-import CustomDropdownEditor from './CustomDropdownEditor';
+import { defineEntity, RefractTypes, Entity } from "@refract-cms/core";
+import CustomDropdownEditor from "./CustomDropdownEditor";
 
 export interface ProductEntity extends Entity {
   customNumber: number;
 }
 
-export interface ProductModel extends ProductEntity {
-}
+export interface ProductModel extends ProductEntity {}
 
 export const ProductSchema = defineEntity<ProductEntity, ProductModel>({
   options: {
@@ -60,7 +60,7 @@ export const ProductSchema = defineEntity<ProductEntity, ProductModel>({
   },
   properties: {
     customNumber: {
-      displayName: 'Custom number',
+      displayName: "Custom number",
       defaultValue: 3,
       editorComponent: CustomDropdownEditor,
       type: RefractTypes.number
@@ -68,4 +68,3 @@ export const ProductSchema = defineEntity<ProductEntity, ProductModel>({
   }
 });
 ```
-
