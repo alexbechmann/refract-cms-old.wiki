@@ -26,7 +26,7 @@ export default ({ value, setValue }: PropertyEditorProps<number>) => {
   return (
     <div>
       <Typography className={classes.highlightedText} gutterBottom>
-        This is an example of using current theme to render text with primary
+        This is an example of using current theme to render text with secondary
         color.
       </Typography>
       <select
