@@ -2,8 +2,10 @@ You can create a custom editor component using react.
 
 It takes in props as generic type: 'PropertyEditorProps<T>'. In this example T is 'number', this means that it can only be applied to entity properties of type number.
 
+## Create custom editor component
+
 *CustomDropdownEditor.tsx*
-```
+```typescript
 import React from 'react';
 import { PropertyEditorProps } from '@refract-cms/core';
 import { Typography, Theme } from '@material-ui/core';
@@ -33,9 +35,9 @@ export default ({ value, setValue }: PropertyEditorProps<number>) => {
 };
 ```
 
-Usage: 
+## Usage
 
-```
+```typescript
 import {
   defineEntity,
   RefractTypes,
