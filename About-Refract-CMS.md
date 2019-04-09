@@ -39,9 +39,6 @@ You are responsible for:
 - Serving an express app using the Refract-CMS express middleware.
 - React editor dashboard.
 
-You are free to choose how to do this. Here are some suggestions:
+You are free to choose how to do this. We recommend deploying a razzle universal app to heroku or dokku.
 
-- Razzle universal app
-- create-react-app frontend & NodeJS backend.
-
-Some hosting providers
+Guides coming soon...
