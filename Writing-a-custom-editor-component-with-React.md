@@ -62,8 +62,7 @@ export const ProductSchema = defineEntity<ProductEntity, ProductModel>({
       defaultValue: 3,
       editorComponent: CustomDropdownEditor,
       type: RefractTypes.number
-    },
-    // ... schema properties omitted for brevity
+    }
   }
 });
 ```
