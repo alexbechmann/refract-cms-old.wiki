@@ -12,7 +12,7 @@ This approach has some advantages:
 * It allows teams to properly code-review schema changes using their current git workflows. 
 * Your schema's can be copy/pasted between projects, or distributed using your organizations private NPM registry etc.
 * Your schema can be deployed to multiple environments without requiring you to do duplicate work in a GUI or database imports, You just deploy the code and start editing.
-* Clean database, Refract-CMS only creates one "collection" per schema.
+* Clean database, Refract-CMS only creates one "collection" per schema, as it doesn't have to store schema information in there.
 
 
 ## GraphQL
