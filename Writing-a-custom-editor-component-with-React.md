@@ -2,6 +2,8 @@ You can create a custom editor component using react.
 
 It takes in props as generic type: 'PropertyEditorProps<T>'. In this example T is 'number', this means that it can only be applied to entity properties of type number.
 
+Inside this component, you have access to props.value & props.setValue. NB props.value can be undefined, so this case needs to be handled.
+
 ## Create custom editor component
 
 *CustomDropdownEditor.tsx*
