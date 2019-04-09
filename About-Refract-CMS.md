@@ -22,6 +22,8 @@ A common example of this is a reference to another entity type.
 Image this example, you have two schemas: Product & Product category, Product can pick many many Product categories.
 E.g. The database representation of a product would have a list of productCategoryIds. This can be resolved on the server to return the corresponding schema and fully utilize the power of GraphQL.
 
+![](https://github.com/alexbechmann/refract-cms/blob/develop/docs/src/assets/admin-dashboard.png)
+
 ## Customization
 Property editors for each property on the entity model are added to the schema here, allowing you to choose between some of the in-built editors (TextBox, Select, Image) or to write your own.
 
