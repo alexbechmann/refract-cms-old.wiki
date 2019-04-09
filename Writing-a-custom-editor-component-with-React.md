@@ -18,7 +18,7 @@ export default ({ value, setValue }: PropertyEditorProps<number>) => {
   return (
     <div>
       <Typography className={classes.highlightedText} gutterBottom>
-        NB: This is an example of a custom component. See './src/refract-cms/property-editors/CustomDropdownEditor.tsx'
+        This is an example of using current theme to render text with primary color.
       </Typography>
       <select value={value} onChange={e => setValue(parseInt(e.target.value, 10))}>
         <option>1</option>
