@@ -39,6 +39,11 @@ You are responsible for:
 - Serving an express app using the Refract-CMS express middleware.
 - React editor dashboard.
 
-You are free to choose how to do this. We recommend deploying a razzle universal app to heroku or dokku.
+You are free to choose how to do this. You can host it with any combination of hosting providers, as long as you can run node with express on the server & render react components on the frontend.
+
+Our recommendended architectures include:
+* A razzle universal app to heroku/dokku/zeit now. Example: <https://github.com/alexbechmann/refract-cms-example>
+* A NodeJS app to heroku/dokku/zeit now & create-react-app to render dashboard.
+
 
 Guides coming soon...
