@@ -38,7 +38,7 @@ export interface NewsArticleEntity extends Entity {
 }
 
 // This interface describes the data model that will be publically queryable in the Graphql endpoint.
-// You will resolve this interface on the server from the original enitity.
+// If this has any extra properties, you will resolve have to provide a resolve function in the server middleware (see server.ts below)
 export interface NewsArticleModel extends NewsArticleEntity {
   imageModel: ImageModel<"profile" | "large">;
 }
