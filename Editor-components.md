@@ -2,7 +2,7 @@
 
 ## Text editor
 ```typescript
-import { createTextEditor } from '@refract-cms/core';
+import { RefractTypes, createTextEditor } from '@refract-cms/core';
 
 properties: {
   ...
@@ -18,7 +18,7 @@ properties: {
 ```
 ## Date picker editor
 ```typescript
-import { createTextEditor } from '@refract-cms/core';
+import { RefractTypes, createTextEditor } from '@refract-cms/core';
 
 properties: {
   ...
