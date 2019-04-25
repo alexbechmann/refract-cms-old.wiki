@@ -4,9 +4,9 @@ Refract-CMS is an open source, code first, self-hosted headless CMS using React,
 
 ## How is it different from other CMS's?
 
-Unlike most other CMS systems, the schema is defined in JavaScript/TypeScript, and we do not force developers to use elaborate GUI's.
+Unlike most other CMS systems, all customization, including the schema, is defined in JavaScript/TypeScript.
 
-Developers can live entirely in their chosen code editor, while content editors can utilize a blazing fast React based single-page-app, to manage content.
+Developers can live entirely in their chosen code editor, while content editors can utilize a blazing fast React based single-page-app, to manage content (and nothing else).
 
 Content management systems were originally developed to help non-developers create content for websites without writing code. Since then however, it appears that many CMS systems unnecessarily try to protect developers from writing code aswell! Many requiring developers to use GUI's, and then afterwards going into code and writing classes anyway in their chosen frontend.
 
@@ -16,14 +16,15 @@ This approach has some advantages:
 - Your schema's can be copy/pasted between projects, or distributed using your organizations private NPM registry etc.
 - Your schema can be deployed to multiple environments without requiring you to do duplicate work in a GUI or database imports, You just deploy the code and start editing.
 - Clean database, Refract-CMS only creates one mongo collection per schema, as it doesn't have to store schema information in there.
+- If your using typescript, your frontend code can import the same typescript interfaces used to define the CMS schema, so your models will never be out of sync.
 
 ## GraphQL
 
-The express middleware generates exposes a GraphQL endpoint based on your schema. You are able to extend/override the resolvers if you would like to perform any server side logic or model mutations on the server.
+The express middleware exposes a GraphQL endpoint based on your schema. You are able to extend/override the resolvers if you would like to perform any server-side logic before it reaches the frontend.
 
 A common example of this is a reference to another entity type.
 
-Image this example, you have two schemas: Product & Product category, Product can pick many many Product categories.
+Imagine this example, you have two schemas: Product & Product category, Product can pick many many Product categories.
 E.g. The database representation of a product would have a list of productCategoryIds. This can be resolved on the server to return the corresponding schema and fully utilize the power of GraphQL.
 
 ![](./assets/graphql-screenshot.png)
