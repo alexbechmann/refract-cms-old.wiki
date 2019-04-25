@@ -1,6 +1,6 @@
 ## What is Refract-CMS?
 
-Refract-CMS is an open source, code first, self-hosted headless CMS using React, Express & MongoDB.
+Refract-CMS is an open source, code first, self-hosted headless CMS using React, Express & MongoDB. It is currently in alpha development phase.
 
 ## How is it different from other CMS's?
 
