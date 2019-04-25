@@ -18,7 +18,7 @@ properties: {
 ```
 ## Date picker editor
 ```typescript
-import { RefractTypes, createTextEditor } from '@refract-cms/core';
+import { RefractTypes, createDatePickerEditor } from '@refract-cms/core';
 
 properties: {
   ...
