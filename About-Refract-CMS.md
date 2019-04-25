@@ -8,7 +8,7 @@ Unlike most other CMS systems, the schema is defined in JavaScript/TypeScript, a
 
 Developers can live entirely in their chosen code editor, while content editors can utilize a blazing fast React based single-page-app, to manage content.
 
-Content management systems were originally developed to help non-developers create content for websites without writing code. Since then however, it appears that many CMS systems unnecessarily try to protect developers from writing code aswel! Many requiring developers to use elaborate GUI's, and then afterwards going into code and writing classes anyway in their chosen frontend.
+Content management systems were originally developed to help non-developers create content for websites without writing code. Since then however, it appears that many CMS systems unnecessarily try to protect developers from writing code aswell! Many requiring developers to use GUI's, and then afterwards going into code and writing classes anyway in their chosen frontend.
 
 This approach has some advantages:
 
