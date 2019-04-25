@@ -31,16 +31,6 @@ E.g. The database representation of a product would have a list of productCatego
 
 ![](./assets/graphql-screenshot.png)
 
-*Server code snippet*
-```typescript
-createPublicSchema(ProductSchema, ({ resolveReferences, schema }) => {
-  return {
-    ...schema.properties,
-    productCategories: resolveReferences(ProductCategorySchema, 'productCategoryIds')
-  };
-})
-```
-
 ## Customization
 
 Property editors for each property on the entity model are added to the schema here, allowing you to choose between some of the in-built editors (TextBox, Select, Image) or to write your own.
