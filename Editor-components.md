@@ -15,7 +15,7 @@ properties: {
     type: RefractTypes.string
   }
 }
-
+```
 ## Date picker editor
 ```typescript
 import { createTextEditor } from '@refract-cms/core';
