@@ -31,19 +31,10 @@ properties: {
 
 ```
 
-```typescript
-import {
-  createTextEditor,
-createDatePickerEditor,
-  createLocationEditor,
-  createSingleDropdownEditor,
-  createMultipleDropdownEditor,
-  createMultipleEntityPickerEditor,
-  
-  createFileUploadEditor,
-  createImagePickerEditor,
-  createListEditor,
-  createSingleEntityPickerEditor
-} from '@refract-cms/core';
-```
-
+## Image Picker Editor
+## Single Dropdown Editor
+## Multiple Dropdown Editor
+## Multiple Entity Picker Editor
+## Single Entity Picker Editor
+## List Editor
+## File Upload Editor
