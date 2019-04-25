@@ -27,7 +27,7 @@ The express middleware exposes a GraphQL endpoint based on your schema. You are 
 A common example of this is a reference to another entity type.
 
 Imagine this example, you have two schemas: Product & Product category, Product can pick many many Product categories.
-E.g. The database representation of a product would have a list of productCategoryIds. This can be resolved on the server to return the corresponding schema and fully utilize the power of GraphQL.
+E.g. The database representation of a product would have a list of productCategoryIds. This reference can be resolved on the server and the Refract-CMS framework takes care of generating the GraphQL schema & retrieving the data from the database.
 
 ![](./assets/graphql-screenshot.png)
 
