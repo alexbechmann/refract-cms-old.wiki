@@ -23,7 +23,6 @@ import {
   createSingleEntityPickerEditor,
   createMultipleEntityPickerEditor
 } from "@refract-cms/core";
-import { NewsArticleEntity } from "./news-article.entity";
 import DescriptionIcon from "@material-ui/icons/Description";
 import moment from "moment";
 
